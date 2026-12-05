@@ -21,7 +21,8 @@ python3 -m http.server 8000
 - **Mine:** hold **E** near a planet with ore left to mine 6 ore/s into your cargo. Sell minerals at a station for 6 cr each; survey data sells for 4 cr each.
 - **Trade:** dock at HELIX STATION (trade hub) or ARGUS OUTPOST (research post, +2 cr per data) to refuel (0.5 cr/unit), repair (0.4 cr/hull) and buy upgrades — Ion Engine, Deep Scanner, Cargo Racks and Ablative Shield, 3 levels each.
 - **Survive:** asteroids damage your hull, the star burns you inside 190 px, and empty fuel means a rescue tow (up to 25 cr) back to HELIX. Scoop free hydrogen at MYRRH, the gas giant, once it is scanned.
-- **Demo:** open `game/index.html?demo=1` and the autopilot plays the whole survey itself (about 2 minutes, rating S). `?shot=1..5` jumps straight to the title, a mid-mission scan, the trade menu, an early scan, or the mission-complete screen.
+- **Demo:** open `game/index.html?demo=1` and the autopilot plays the whole survey itself (about 2 minutes, rating S). `?shot=1..5` jumps straight to the title, a mid-mission scan, the trade menu, an early scan, or the mission-complete screen. Seeded RNG (`?seed=42` by default) makes every run deterministic.
+- **Sound:** WebAudio blips for scans, sales and docks (M mutes). No assets, no network — one HTML file, 66 KB.
 
 ---
 

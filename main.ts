@@ -15,7 +15,7 @@
 // the entry while they are missing or over their byte cap; that refusal is
 // expected until the screenshots are taken.
 
-import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -205,10 +205,6 @@ function refusalReport(dir: string, caps: DossierCaps, err: Error): string {
       }
     }
   }
-
-  // Keep the byte count honest: readFileSync is unused elsewhere in this
-  // file; the dossier itself is written by buildDossier above.
-  void readFileSync;
 
   if (found.length === 0) return `main.ts: no dossier.json written: ${err.message}`;
   return [
